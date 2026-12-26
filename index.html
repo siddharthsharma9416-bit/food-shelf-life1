@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Food Shelf Life Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="container">
+
+    <header class="header">
+      <div class="logo">FS<span>+</span></div>
+      <p class="eyebrow">SMART FOOD ANALYSIS</p>
+      <h1>Food Shelf Life <span>Calculator</span></h1>
+      <p class="subtitle">Track your product's freshness timeline.</p>
+    </header>
+
+    <section class="calculator glass">
+      <div class="today-box">
+        <div>
+          <span class="small-label">TODAY'S DATE</span>
+          <strong id="todayDate">Loading...</strong>
+        </div>
+        <div class="calendar-icon">▦</div>
+      </div>
+
+      <div class="form-grid">
+        <div class="input-group">
+          <label for="mfgDate">Manufacturing Date</label>
+          <input type="date" id="mfgDate" required>
+        </div>
+
+        <div class="input-group">
+          <label for="expiryDate">Expiry Date</label>
+          <input type="date" id="expiryDate" required>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="calculateBtn" class="primary-btn">
+          Calculate Shelf Life <span>↗</span>
+        </button>
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+
+      <p id="errorMessage" class="error"></p>
+    </section>
+
+    <section id="result" class="result glass hidden">
+
+      <div class="result-heading">
+        <div>
+          <p class="small-label">PRODUCT ANALYSIS</p>
+          <h2 id="statusText">ANALYSIS RESULT</h2>
+        </div>
+        <span id="statusDot" class="status-dot"></span>
+      </div>
+
+      <div class="percentage-card">
+        <p class="small-label">REMAINING SHELF LIFE</p>
+
+        <div class="percentage" id="remainingPercent">0%</div>
+
+        <div class="progress-track">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <p id="statusMessage" class="status-message"></p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span>Total Shelf Life</span>
+          <strong id="totalDays">0</strong>
+          <small>Days</small>
+        </div>
+
+        <div class="stat-card">
+          <span>Days Used</span>
+          <strong id="usedDays">0</strong>
+          <small>Days</small>
+        </div>
+
+        <div class="stat-card">
+          <span>Days Remaining</span>
+          <strong id="remainingDays">0</strong>
+          <small>Days</small>
+        </div>
+
+        <div class="stat-card">
+          <span>Shelf Life Used</span>
+          <strong id="usedPercent">0%</strong>
+          <small>Consumed</small>
+        </div>
+      </div>
+
+      <div id="expiryPanel" class="expiry-panel">
+        <p class="small-label">EXPIRY COUNTDOWN</p>
+        <h3 id="countdown">0 Days</h3>
+        <p>Time remaining until expiry</p>
+      </div>
+
+      <p class="disclaimer">
+        This calculator provides a date-based shelf-life estimate only.
+        It cannot determine food freshness or safety. Always follow
+        package instructions and recommended storage conditions.
+      </p>
+    </section>
+
+    <footer>
+      FOOD SHELF LIFE ANALYZER <span>•</span> 2026
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
